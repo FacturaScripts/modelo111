@@ -95,7 +95,7 @@
     "m190-key": "Code",
     "m190-limitations": "Model 190 omvat de ontvangers met inhoudingen in de boekhouding en geldelijke inkomsten uit het betreffende boekjaar. Inkomsten in natura, arbeidsongeschiktheid, achterstallige betalingen of terugbetalingen uit andere boekjaren en werknemers zonder inhouding moeten afzonderlijk worden toegevoegd.",
     "m190-missing-name": "de naam ontbreekt",
-    "m190-missing-spouse-nif": "bij gezinssituatie 2 moet het NIF van de echtgenoot/echtgenote worden vermeld",
+    "m190-missing-spouse-nif": "bij gezinssituatie 2 moet het NIF van de echtgenoot\/echtgenote worden vermeld",
     "m190-name": "Achternaam en voornaam of bedrijfsnaam",
     "m190-negative-base": "de inkomsten van het boekjaar zijn negatief",
     "m190-negative-withholding": "de inhoudingen van het boekjaar zijn negatief",
@@ -124,7 +124,6 @@
     "model-190-p": "Model 190 is een jaarlijkse aangifte van de ingehouden inkomstenbelasting op werknemers, beroepsbeoefenaars en ondernemers.",
     "previous-period-income": "Inkomsten van de vorige periode",
     "recipients-detail": "Ontvangers",
-    "taxation-spain": "Fiscalidad España",
     "total-to-enter": "In te voeren totaal",
     "withholding-base": "Grondslag voor inhoudingen",
     "withholdings-made": "Toegepaste inhoudingen"
